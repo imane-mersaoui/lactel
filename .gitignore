@@ -1,0 +1,15 @@
+# Participations, photos et mot de passe de l'administration
+/data/
+*.sqlite
+*.sqlite-*
+
+# Accès à la base de données
+/api/config.local.php
+
+# Réglages de l'ordinateur
+/.claude/
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+*.log
